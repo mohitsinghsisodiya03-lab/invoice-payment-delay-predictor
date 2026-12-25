@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mohitsinghsisodiya03-lab.github.io/invoice-payment-delay-predictor/sitemap.xml
